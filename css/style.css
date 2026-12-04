@@ -623,8 +623,66 @@ nav ul#user_info {
 }
 
 @media (max-width: 600px) {
-    .products { grid-template-columns: 1fr; }
-    .search-bar { flex-direction: column; align-items: stretch; }
-    .search-bar select { width: 100%; }
-    .form-row { flex-direction: column; gap: 0; }
+    .container {
+        width: 92%;
+    }
+
+    .header-content {
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .brand {
+        font-size: 20px;
+    }
+
+    .welcome-center {
+        width: 100%;
+        text-align: center;
+        order: 3;
+        font-size: 14px;
+    }
+
+    .carts_products {
+        width: 260px;
+        right: -50px;
+    }
+
+    
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .search-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-bar select {
+        width: 100%;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .section-form {
+        padding: 22px 18px;
+    }
+
+    .cart-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cart-card img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .cart-card-actions {
+        justify-content: center;
+    }
 }

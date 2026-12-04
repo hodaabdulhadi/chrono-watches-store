@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHRONO Watches | Cart Products</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="brand">
+                    <i class="fa-regular fa-clock"></i> CHRONO <span>Watches</span>
+                </a>
+
+                <div class="welcome-center" id="welcome_center">
+                    <span id="user"></span>
+                </div>
+
+                <nav>
+                    <ul id="links">
+                        <li><a href="login.html" class="btn-outline-navy">Login</a></li>
+                        <li><a href="register.html" class="btn-solid-bronze">Register</a></li>
+                    </ul>
+                    <ul id="user_info">
+                        <li><a href="index.html" class="btn-outline-navy">Watches</a></li>
+                        <li><a href="#" id="logout" class="btn-outline-danger">Logout</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="cart-page">
+        <div class="container">
+            <div class="cart-grid" id="cart_page_products"></div>
+
+            <div class="total-price-wrap">
+                <h3>Total Price: <span id="total_price">$0</span></h3>
+            </div>
+
+            <hr class="section-divider">
+
+            <div class="fav-section">
+                <h2 class="fav-heading">Favorite Watches</h2>
+                <div class="fav-underline"></div>
+                <div class="products fav-grid" id="fav_page_products"></div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/user.js"></script>
+    <script src="js/carts.js"></script>
+</body>
+</html>
